@@ -37,4 +37,4 @@ jobs:
         env:
           RSPEC_VERSION: "~> ${{ matrix.rspec }}"
           SIMPLECOV_VERSION: "~> ${{ matrix.simplecov }}"
-        run: bundle exec cucumber --tags @ruby-app
+        run: bundle exec cucumber --retry 3 --no-strict-flaky --tags @ruby-app
